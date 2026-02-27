@@ -7,11 +7,9 @@ class Symbole;
 
 class State {
 public:
-    State(std::string n) : name(n) {}
+    State() {};
     virtual ~State() {}
     virtual bool transition(Automate& automate, Symbole* s) = 0;
-protected:
-    std::string name;
 };
 
 class State0 : public State { public: State0(); bool transition(Automate&, Symbole*) override; };
