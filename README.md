@@ -1,0 +1,5 @@
+Pour éxecuter : 
+
+Make 
+./lexer
+
